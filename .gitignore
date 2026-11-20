@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+# PyCharm settings
+.idea/
+.DS_Store
+# documents
+*.pdf
+# original recordings (trimmed, silent versions are in videos/)
+*.mov
+WhatsApp*.mp4
